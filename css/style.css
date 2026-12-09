@@ -1194,3 +1194,315 @@ body:has(.icp-ai-page) .icp-ai-launcher{display:none!important}
 
 /* Roadmaps hub */
 .roadmap-loading{min-height:220px;display:grid;place-items:center;color:#587066;font-weight:700}.roadmap-intro{padding:28px;border:1px solid #e9dcc0;border-radius:20px;background:linear-gradient(135deg,#fffdf7,#f8f0dc)}.roadmap-kicker{margin:0 0 8px;color:#8d1c2b;font-size:12px;font-weight:800;letter-spacing:.12em}.roadmap-intro h4,.roadmap-detail h4{margin:0;color:#064b35;font-size:clamp(24px,3vw,36px);letter-spacing:-.035em}.roadmap-intro>p:last-child,.roadmap-detail-summary{max-width:760px;color:#506056;line-height:1.7}.roadmap-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:20px}.roadmap-card{display:flex;flex-direction:column;align-items:flex-start;gap:13px;padding:23px;border:1px solid #e7dcc0;border-radius:18px;background:#fffdf7;box-shadow:0 10px 25px rgba(6,75,53,.05)}.roadmap-card h5{margin:0;color:#064b35;font-size:19px}.roadmap-card p{margin:0;color:#58665e;line-height:1.6}.roadmap-card-audience{color:#8d1c2b;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.roadmap-card-meta,.roadmap-duration{color:#805c18;font-size:13px;font-weight:700}.roadmap-card .resource-button{margin-top:auto}.roadmap-detail{max-width:860px;padding:34px;border:1px solid #e9dcc0;border-radius:20px;background:#fffdf7}.roadmap-back{padding:0;border:0;background:transparent;color:#8d1c2b;font:inherit;font-weight:800;cursor:pointer}.roadmap-detail h4{margin-top:16px}.roadmap-steps{display:grid;gap:0;margin:28px 0;padding:0;list-style:none;counter-reset:roadmap}.roadmap-steps li{position:relative;padding:0 0 24px 60px;counter-increment:roadmap}.roadmap-steps li:before{content:counter(roadmap);position:absolute;left:0;top:0;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#064b35;color:#f4c95d;font-weight:800}.roadmap-steps li:not(:last-child):after{content:'';position:absolute;left:16px;top:38px;bottom:2px;width:1px;background:#d7c89e}.roadmap-steps strong{display:block;color:#064b35;font-size:17px}.roadmap-steps p{margin:7px 0 0;color:#536158;line-height:1.65}@media(max-width:640px){.roadmap-intro,.roadmap-detail{padding:22px}.roadmap-steps li{padding-left:50px}}
+
+/* =====================================================
+   ICP AI — INTERFACE POLISH
+   Preserves existing green, burgundy and cream colours.
+   Layout and usability improvements only.
+   ===================================================== */
+
+/* Main application layout */
+.icp-ai-shell {
+  grid-template-columns: 265px minmax(0, 1fr);
+  border-radius: 18px;
+  overflow: hidden;
+  min-width: 0;
+}
+
+/* Sidebar */
+.icp-ai-sidebar {
+  min-width: 0;
+  padding: 17px 13px;
+}
+
+.icp-ai-sidebar-top {
+  padding-bottom: 16px;
+}
+
+.icp-ai-new-chat {
+  min-height: 44px;
+  width: 100%;
+  justify-content: center;
+  border-radius: 11px;
+  font-weight: 700;
+}
+
+.icp-ai-history {
+  min-width: 0;
+  overflow-x: hidden;
+}
+
+.icp-ai-history-row {
+  min-width: 0;
+  border-radius: 10px;
+}
+
+.icp-ai-history-open {
+  min-width: 0;
+}
+
+.icp-ai-history-open span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Main conversation */
+.icp-ai-main {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.icp-ai-header {
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.icp-ai-heading {
+  min-width: 0;
+}
+
+.icp-ai-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+
+.icp-ai-controls select {
+  min-width: 0;
+  max-width: 145px;
+  border-radius: 9px;
+}
+
+/* Conversation messages */
+.icp-ai-messages {
+  min-width: 0;
+  width: 100%;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  overflow-wrap: anywhere;
+}
+
+.icp-ai-message {
+  min-width: 0;
+  width: 100%;
+}
+
+.icp-ai-message-body {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.icp-ai-message.is-user .icp-ai-message-body {
+  width: fit-content;
+  max-width: min(82%, 650px);
+  overflow-wrap: anywhere;
+}
+
+/* Assistant response readability */
+.icp-ai-answer {
+  min-width: 0;
+  width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.icp-ai-answer pre,
+.icp-ai-code-block {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.icp-ai-answer img {
+  max-width: 100%;
+  height: auto;
+}
+
+.icp-ai-answer table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+/* Welcome screen */
+.icp-ai-welcome {
+  width: 100%;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.icp-ai-prompts {
+  align-items: stretch;
+}
+
+.icp-ai-prompt {
+  min-width: 0;
+  height: 100%;
+  text-align: left;
+}
+
+/* Composer */
+.icp-ai-composer-area {
+  width: 100%;
+  min-width: 0;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.icp-ai-composer {
+  width: 100%;
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+  align-items: flex-end;
+  border-radius: 17px;
+}
+
+.icp-ai-composer textarea {
+  min-width: 0;
+  width: 100%;
+  max-height: 180px;
+  resize: none;
+  overflow-y: auto;
+}
+
+.icp-ai-send,
+#icpAiAttach,
+#icpAiMic {
+  flex-shrink: 0;
+  min-height: 38px;
+}
+
+.icp-ai-attachment-status {
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+  overflow-wrap: anywhere;
+}
+
+/* Mobile and tablet */
+@media (max-width: 900px) {
+  .icp-ai-shell {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    min-width: 0;
+  }
+
+  .icp-ai-main {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .icp-ai-header {
+    padding: 10px 13px;
+  }
+
+  .icp-ai-controls {
+    max-width: 100%;
+  }
+
+  .icp-ai-controls select {
+    max-width: 115px;
+  }
+
+  .icp-ai-messages {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .icp-ai-composer-area {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 600px) {
+  .icp-ai-shell {
+    width: 100%;
+    height: calc(100dvh - 88px) !important;
+    min-height: 0;
+    border-radius: 0;
+  }
+
+  .icp-ai-header {
+    gap: 8px;
+    padding: 9px 10px;
+  }
+
+  .icp-ai-heading {
+    flex: 1 1 100%;
+  }
+
+  .icp-ai-controls {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .icp-ai-controls select {
+    width: 100%;
+    max-width: none;
+    height: 36px;
+    padding-left: 7px;
+    padding-right: 20px;
+    font-size: 11px;
+  }
+
+  .icp-ai-messages {
+    padding: 20px 11px 24px;
+  }
+
+  .icp-ai-message {
+    grid-template-columns: 27px minmax(0, 1fr);
+    gap: 8px;
+    margin-bottom: 22px;
+  }
+
+  .icp-ai-message.is-user {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .icp-ai-message.is-user .icp-ai-message-body {
+    max-width: 94%;
+  }
+
+  .icp-ai-message-body {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .icp-ai-composer-area {
+    padding: 9px 9px max(9px, env(safe-area-inset-bottom));
+  }
+
+  .icp-ai-composer {
+    gap: 5px;
+    padding: 7px;
+  }
+
+  .icp-ai-composer textarea {
+    font-size: 14px;
+    min-height: 38px;
+  }
+
+  .icp-ai-attachment-status {
+    margin: 0 4px 8px;
+  }
+
+  .icp-ai-disclaimer {
+    display: none;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .icp-ai-messages {
+    scroll-behavior: auto;
+  }
+}
